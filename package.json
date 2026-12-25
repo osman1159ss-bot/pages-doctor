@@ -2,6 +2,7 @@
   "name": "pages-doctor",
   "version": "1.0.0",
   "description": "Find out why a GitHub Pages site is blank or unstyled",
+  "license": "MIT",
   "main": "doctor.js",
   "bin": {
     "pages-doctor": "doctor.js"
