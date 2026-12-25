@@ -1,0 +1,19 @@
+{
+  "name": "pages-doctor",
+  "version": "1.0.0",
+  "description": "Find out why a GitHub Pages site is blank or unstyled",
+  "main": "doctor.js",
+  "bin": {
+    "pages-doctor": "doctor.js"
+  },
+  "files": [
+    "doctor.js"
+  ],
+  "scripts": {
+    "test": "node --test doctor.test.js"
+  },
+  "homepage": "https://osman1159ss-bot.github.io/doctor/",
+  "engines": {
+    "node": ">=18"
+  }
+}
